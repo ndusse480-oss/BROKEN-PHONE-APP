@@ -120,9 +120,9 @@ public class MainActivity extends Activity {
         contentLayout.removeAllViews();
         contentLayout.addView(makeText("Broken Phone Setup", 18, Color.parseColor("#0F172A"), true));
         contentLayout.addView(makeText(
-                "1. Tap Start Receiver (auto-visible on Wi-Fi)
-2. Tap Start Screen Sharing & allow
-3. Turn ON Phone Remote in Accessibility",
+                "1. Tap Start Receiver (auto-visible on Wi-Fi)\n"
+                + "2. Tap Start Screen Sharing & allow\n"
+                + "3. Turn ON Phone Remote in Accessibility",
                 13, Color.parseColor("#475569"), false));
 
         String accessState = RemoteAccessibilityService.instance != null ? "ON" : "OFF";
