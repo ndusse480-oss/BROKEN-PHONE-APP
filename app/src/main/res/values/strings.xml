@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Phone Remote</string>
-    <string name="accessibility_description">Allows your other phone to tap and swipe on this phone.</string>
+    <string name="accessibility_description">Allows your other phone to tap, long-press, swipe, and control this phone.</string>
 </resources>
